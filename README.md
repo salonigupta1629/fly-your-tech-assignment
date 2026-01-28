@@ -19,7 +19,7 @@ A full-stack AI-powered chatbot with tool calling for "Fly Your Tech" company. D
 
 ##  Demo Video
 Watch the complete working demonstration on Loom:
-[![Loom Demo](https://img.shields.io/badge/LOOM-DEMO-665df5)](LOOM_VIDEO_LINK)
+[![Loom Demo](https://img.shields.io/badge/LOOM-DEMO-665df5)](https://www.loom.com/share/b8f72400c41b427aba641f5b02b819f2)
 
 The demo shows:
 1. Project structure and setup
@@ -90,5 +90,5 @@ npm run dev
 ### Author
 Saloni Gupta
 - **Submission Links**: 
-  - Loom Video: [LOOM_LINK]
+  - Loom Video: https://www.loom.com/share/b8f72400c41b427aba641f5b02b819f2
   - GitHub Repo: https://github.com/salonigupta1629/fly-your-tech-assignment.git
