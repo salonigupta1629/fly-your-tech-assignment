@@ -30,7 +30,7 @@ The demo shows:
 
 ## GitHub Repository
 Find the complete source code on GitHub:
-[![GitHub](https://img.shields.io/badge/GITHUB-REPO-24292e)](GITHUB_REPO_LINK)
+[![GitHub](https://img.shields.io/badge/GITHUB-REPO-24292e)](https://github.com/salonigupta1629/fly-your-tech-assignment.git)
 
 
 ##  Project Structure
@@ -82,7 +82,8 @@ npm run dev
 
 
 ## Submission Details
-- **Submitted via**: Google Form - Fly Your Tech Internship
+- **Submitted via**: Google Form - Fly Your Tech Assignment
+- **Submitted by**: Saloni Gupta
 - **Evaluation Criteria**: All requirements successfully implemented
 
 ```
@@ -90,4 +91,4 @@ npm run dev
 Saloni Gupta
 - **Submission Links**: 
   - Loom Video: [LOOM_LINK]
-  - GitHub Repo: [GITHUB_LINK]
+  - GitHub Repo: https://github.com/salonigupta1629/fly-your-tech-assignment.git
